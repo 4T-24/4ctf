@@ -1,8 +1,6 @@
 module 4ctf
 
-go 1.23
-
-toolchain go1.23.4
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v1.4.0
@@ -20,7 +18,7 @@ require (
 	github.com/volatiletech/sqlboiler/v4 v4.17.1
 	github.com/volatiletech/strmangle v0.0.8
 	golang.org/x/crypto v0.31.0
-	golang.org/x/text v0.21.0
+	golang.org/x/text v0.39.0
 	gopkg.in/validator.v2 v2.0.1
 )
 
